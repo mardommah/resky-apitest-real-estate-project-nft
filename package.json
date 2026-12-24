@@ -21,7 +21,7 @@
     "framer-motion": "^10.16.4",
     "git": "^0.1.5",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.5.1",
+    "mongoose": "^9.13.6",
     "mongoose-url-slugs": "^1.0.2",
     "paytmchecksum": "^1.5.1",
     "react": "^18.2.0",
